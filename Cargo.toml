@@ -1,0 +1,14 @@
+[package]
+name = "tinymemory"
+version = "0.1.0"
+edition = "2021"
+[lib]
+path = "rust/tinymemory/src/lib.rs"
+[[bin]]
+name = "extractor_artifact"
+path = "rust/tinymemory/src/extractor_artifact.rs"
+[[test]]
+name = "oracle_roundtrip"
+path = "rust/tinymemory/tests/oracle_roundtrip.rs"
+[dev-dependencies]
+hegel = { package = "hegeltest", version = "=0.28.2" }

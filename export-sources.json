@@ -1,0 +1,264 @@
+{
+  "source_revision": "1d324244a647495093ee535102835e4decbfb640",
+  "files": [
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/CLI.lean",
+      "sha256": "5018e8e7c27dcb967fbf0c95137c3b3ce7759d8a60c6498c826baf5f088dd0a8"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Audit.lean",
+      "sha256": "a36f0a067c8bac26d641b4122036d22efa3dbb1e46e25ecdfef6c02bd4af6786"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Certificates.lean",
+      "sha256": "3324b47d23ed897bede31197c429bfdef3cb83b2386d53f13aa3bd4a6066efe4"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness/Collect.lean",
+      "sha256": "f67b88c0aa9aa743e60d2f110d521437a268129a19d4e2e7af91a7f66907d2c2"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness/ISA.lean",
+      "sha256": "9827c7aa4e8ea855cec638274d937cb64691716947ab869e966cf92b11ad6623"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness/Line.lean",
+      "sha256": "efd71f7580b5df4770664c3698429a569ef2b1b68aef1356647fe0d3267acecc"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness/Lowering.lean",
+      "sha256": "361645ae3ba1f58cf3eec7cac5e16e3d3788b89f2bfd47d3fa748294889b39ef"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness/ParseFields.lean",
+      "sha256": "f3edd0a69878c8aa359cadc199a733999924a12fbc25e73296c682bef404656d"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness/Parser.lean",
+      "sha256": "7ecdd9c73cfac8dfcb8628e5bccab563e929a4089c16a47fc0a4c3ee1689ec43"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness/Program.lean",
+      "sha256": "b3e1cec8f7148592b6370fea17e5280333d2313889a28099daa639aba8593ea1"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Correctness.lean",
+      "sha256": "b72d3bfc6c7b9cce2d860a84e628ba664dff1c12701cae1091a73bb591a574cb"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/ParseFields.lean",
+      "sha256": "2973c8a997456420aa7fdbb926f712b058eac297af2c7b9055a8c0f97a822944"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Parser.lean",
+      "sha256": "83e6217cdd25af17dc67df0455e40c4483517af4a44b8a564f8e02070967e11b"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Program.lean",
+      "sha256": "422338fa9eb037fba00bca9b3b5d795b59a1a078c6997376e3968d7a137457af"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/RelocatableCertificates.lean",
+      "sha256": "088b008f4ea898b3a29bc7878c451917c5d4354e7c6241087dbad649ff4eeb03"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/RelocatableCertificatesTests.lean",
+      "sha256": "076597b14bff3bc1e4958971796467b72b1d0da837a78d0ecb1a32bae8c6d095"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Resolve.lean",
+      "sha256": "0893ca2f001ad7ade79ea8a9ec3be8074d920bf37a20406fce09f558b61159f0"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/ResolveCertificates.lean",
+      "sha256": "4f3e9c2cba03350d88003d47e812d10b324a1daaea11fd7d9b4c6af035a120eb"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Spec/Collect.lean",
+      "sha256": "1ee2eef3139f63d07326979435e41a501d8929b22cc4b3cd7c5dbfa61a6fd84e"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Spec/Instruction.lean",
+      "sha256": "0cdbfc5b60b72d9ee8613addac81e181bb60f204fe1792f7f285026c34dac3f8"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Spec/Line.lean",
+      "sha256": "024c6a8ee923a093283a69bedcd1fcb99bec8e6f63e421c822b3e83bfc69cc7d"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Spec/Lowering.lean",
+      "sha256": "e8d524dee17ffd070c4f560acd72134bde46c6859d49de0b58496322b3b5ee0a"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Spec/Program.lean",
+      "sha256": "46c5f81ee513ab4103f6549d5d34937f0efcffbdf681e3b9715b0237ce856d3c"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Spec/Tokens.lean",
+      "sha256": "dd80ee78c45a0e692996a63d23cbeb7bae61eb91d45c4922850cce75829e3087"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/String.lean",
+      "sha256": "44d06bde8713612a25f4b1e7398b6eed782fe16788b61e35f23684af6ff9173b"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/Syntax.lean",
+      "sha256": "e7cdb618eb67e4ec54e25251e1c6651a24ef5428a066cd6d96777880c8429062"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm/TestSupport.lean",
+      "sha256": "d12ecdd8bc74e6dd64eee8f44c3ba2a7c75f6cda7300d9a502d325e929f9e51c"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Asm.lean",
+      "sha256": "75ae048c4e1a6c669dcd19e6dd885ba79cc34b382d465b40f6ddc54f95666c8d"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/AssemblerProvenance.lean",
+      "sha256": "4bee34f379e2f7417b958c44696505047ee0176be5ca266725457a445c2abccc"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Audit.lean",
+      "sha256": "561d48405bad58721ae73849053474a7aa21386592863ec6d1c9525f0b4caa66"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Bounded.lean",
+      "sha256": "8da50045da91668012e05bc871acd2beffd7118894434540ffb42b1b78653aba"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/BoundedOracleMain.lean",
+      "sha256": "5a88874d3e0639df0283644a1c556e1692c90cc7022e4e542aa23c1662569268"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/CLI.lean",
+      "sha256": "a9372f1b8dfebfc523756d1ee4a638e36414af853bfd175559285d3a56b04b08"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Concrete.lean",
+      "sha256": "755d7c91c1e8690f3ca2afd65d64111272ec7e2c9dd40e9eb5f5047fc0e71873"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Encoding/Program.lean",
+      "sha256": "dfcf9c57e3e699ab744f48f3b781e6d428b07b7a28ffb70e4e8d92c34a0f5cef"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Encoding.lean",
+      "sha256": "5ca09d203edc146292bbbe17442cf706cd8856e8a8c564d4c3c3acd32e7f5882"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Fixtures.lean",
+      "sha256": "543b88543a13ab9c7b3be9589fe994b6c91f902967e98bb8f585a3c8240d4650"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Loader/Correctness/Assembled.lean",
+      "sha256": "9e52eb46f2d054ca7ea52aa498cd564f8f4aeec730031d1ebb2a6a027d31deab"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Loader/Correctness/Core.lean",
+      "sha256": "6625707e3f1aea9c3dc731ef639d767d69ae96385a1d1bef1fb6aa90be4aef0e"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Loader/Correctness.lean",
+      "sha256": "50b6d41fc6b766f9789c8629c9feaf405407a96fe89813f42faec6ca02047378"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Loader.lean",
+      "sha256": "aed2745d8bf455d77fe2fd1ab80782edd454059a4e1ba23f1c775f9d61d75a4c"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/Runner.lean",
+      "sha256": "45a42e4578896f0b95c4ca9622417d5f55159431090b86138b3e13c0762b19f3"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable/RunnerFast.lean",
+      "sha256": "1eb509c40b9a4471927df49999bd1fe08afea53e0ca2488f3156921dec483828"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory/Programmable.lean",
+      "sha256": "18c9d4cbbd29246e94ccec9e24ceb05585af20ba7b310e27696dd624ae963d8e"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/Examples/TinyMemory.lean",
+      "sha256": "9ceb34e6b7d94afa6e3cd18c6b9651b56fc68d7b1390a0ab28400476664f1bb2"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/SymbolicTransition.lean",
+      "sha256": "a95b86f5564a0406d2204fcfeeda393d2a7da135480b4c58f40117cbe992f994"
+    },
+    {
+      "path": "Ghot/LTS/QfAbv/SymbolicTransitionSystem.lean",
+      "sha256": "f473d23b201c032d5b1af257c3cfce8b6242143e56b2dfbafd2dbb1213782324"
+    },
+    {
+      "path": "Ghot/LTS.lean",
+      "sha256": "eacac9fc938dc9353387fc72208c988547b2dea7eac4e3cc478ad7e17263ff43"
+    },
+    {
+      "path": "Ghot/QfAbv/ArrayValue.lean",
+      "sha256": "94f207a0efe0aa93d4ea4f7140ceca71f61ca856e64c185a90688661f1cb9d66"
+    },
+    {
+      "path": "Ghot/QfAbv/Ast.lean",
+      "sha256": "fc6e6c77b079ab40c473c02bd8209316db2126f4af1156ad3cb7279c6e3cf97f"
+    },
+    {
+      "path": "Ghot/QfAbv/Eval/Fast.lean",
+      "sha256": "df710d06215ece6b844ead5fe08a753138eef25e2abfcc2aa2cc86f0db2abb9d"
+    },
+    {
+      "path": "Ghot/QfAbv/Eval/FastSimplify.lean",
+      "sha256": "d5cf433e8764ef691ec4377bb6e1449aac80510610870df5bdae8fa21f84ed8e"
+    },
+    {
+      "path": "Ghot/QfAbv/Eval.lean",
+      "sha256": "e231e033701786b3f96c6c5b15d19ada52932bee358c7c229d669ebf1f5b7593"
+    },
+    {
+      "path": "Ghot/QfAbv/Subst.lean",
+      "sha256": "6f44f60cf3e208539e6b28c27adc49f63ffb700bd2ae3d49a27ecd7cf001536d"
+    },
+    {
+      "path": "Ghot/QfAbv/SymbolicLabel.lean",
+      "sha256": "3f8a512a961f20b7f67dfff7bfc68043f383a48d98bfbf0fb8fd8b1917648e65"
+    },
+    {
+      "path": "Ghot/QfAbv/Update.lean",
+      "sha256": "543f7247c92f6fe823a5b158536604b5ccdbea6b9004d8e0cba81c033e0c83eb"
+    },
+    {
+      "path": "fixtures/tinymemory/fixed-behavior.tm",
+      "sha256": "fb39e313c3aa8048c2a7d294d5c2e5e791a05eefdc1763142c38d2ff78c626c0"
+    },
+    {
+      "path": "fixtures/tinymemory/selfhost/interp-step.tm",
+      "sha256": "5031d3179c54dd929d85fa0af341b7e18ea599d8abf9c61840a3b92a9132b9fa"
+    },
+    {
+      "path": "rust/tinymemory/BUILD.bazel",
+      "sha256": "b09ab3aef05b6dad6ee2e4aaf6dde7b4b1ce05d815ef35b04fb545a5b4489539"
+    },
+    {
+      "path": "rust/tinymemory/Cargo.Bazel.lock",
+      "sha256": "2b0613209b3af4eae914993939be3dd4314307c5330cea0a0be8c36f4ee7a5e2"
+    },
+    {
+      "path": "rust/tinymemory/cargo-bazel-lock.json",
+      "sha256": "b3f67aeaeb492a736e552f01c3af917a2950782526a723ccb3bf77f8d0755d82"
+    },
+    {
+      "path": "rust/tinymemory/src/extractor_artifact.rs",
+      "sha256": "3a57c65df38922bd805918cff45b4006fb7e81615c1735ba094a794c2ce1632a"
+    },
+    {
+      "path": "rust/tinymemory/src/lib.rs",
+      "sha256": "0c21e7401c4fc349f282123f670e43ae9c6bf88fa1d0ac30c0aea7d22736f7fa"
+    },
+    {
+      "path": "rust/tinymemory/tests/oracle_roundtrip.rs",
+      "sha256": "6d921cd84aa73746c918ba706b3213636c9a4c7afab5d9656aa101e2e63c5cba"
+    }
+  ],
+  "source_repository": "ghot",
+  "tmvm_source_revision": "c78b76115b3cdb294eb68bddd78c184722ae9f7b",
+  "selection": "Ordinary TinyMemory implementation and proofs; self-host proof modules and their checking/generation machinery removed. Raw interpreter assembly fixture retained."
+}
