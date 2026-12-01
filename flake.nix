@@ -1,6 +1,6 @@
 {
   description = "Concrete trace investigation development tools";
-  inputs.ifrl.url = "github:heartpunk/ifrl/57aec6a76653d65a8ed8c3ef67a7551950e2fc01";
+  inputs.ifrl.url = "github:heartpunk/ifrl/main";
   inputs.nixpkgs.follows = "ifrl/nixpkgs";
   inputs.rust-overlay.follows = "ifrl/rust-overlay";
   outputs = { nixpkgs, rust-overlay, ifrl, ... }:
