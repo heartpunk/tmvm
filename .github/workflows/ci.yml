@@ -44,7 +44,7 @@ jobs:
         run: nix develop --no-write-lock-file --command cargo build --locked --all-targets
       - name: Build Lean oracle and run Rust/Lean integration test
         run: |
-          nix develop --no-write-lock-file --command bash -euo pipefail -c '
+          nix develop --no-write-lock-file --command bash -euo pipefail <<'INTEGRATION'
             lake build tinymemory-bounded-oracle
             TINYMORY_LEAN_ORACLE="$PWD/.lake/build/bin/tinymemory-bounded-oracle" cargo test --locked --test oracle_roundtrip
-          '
+          INTEGRATION
